@@ -1,0 +1,7 @@
+[general]
+name=Segment Editor
+description=Remplace un tronçon d'une entité LineString sans recréer l'entité.
+version=0.2.0
+qgisMinimumVersion=3.22
+author=Erwan
+category=Vector
